@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Fold — an origami maze</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 24 L16 6 L30 24 L16 18 Z' fill='%23d92323'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #2b2118; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #paper-fold-stage { line-height: 0; box-shadow: 0 18px 60px rgba(0,0,0,.55); }
+  canvas { width: min(100vw, 160vh); height: auto; display: block; background: #f7efdd; }
+</style>
+</head>
+<body>
+<div id="paper-fold-stage">
+  <canvas id="paper-fold-canvas" width="1280" height="800" aria-label="Paper Fold origami maze game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
